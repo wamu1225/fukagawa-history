@@ -95,7 +95,7 @@ export const routeStops: RouteStop[] = [
     name: '富岡八幡宮',
     area: '富岡、門前仲町',
     category: 'context',
-    whatWasHere: '寛永4年（1627年）創建の神社。江戸勧進相撲の発祥地であり、伊能忠敬が測量旅の安全を祈願した場所。和倉橋跡のすぐ南に位置する。',
+    whatWasHere: '寛永4年（1627年）創建の神社。江戸勧進相撲の発祥地であり、伊能忠敬が測量の旅の前に参拝したと伝わる場所。和倉橋跡のすぐ南に位置する。',
     whatYouSeeToday: '境内に残る横綱力士碑などの相撲関連の碑石群と、大鳥居横に立つ伊能忠敬の銅像。',
     articleId: 'tomioka-hachimangu',
     lat: 35.6719,

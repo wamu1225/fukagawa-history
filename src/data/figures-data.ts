@@ -299,7 +299,7 @@ const figures: Record<string, Figure> = {
     html: `<figure class="fig">
   <svg viewBox="0 0 300 110" width="100%" role="img" aria-labelledby="tomioka-title tomioka-desc">
     <title id="tomioka-title">富岡八幡宮の年表の図</title>
-    <desc id="tomioka-desc">寛永4年（1627年）の創建から、深川八幡祭りの始まり、勧進相撲の解禁、伊能忠敬像の建立までの年表。</desc>
+    <desc id="tomioka-desc">寛永4年（1627年）の創建から、勧進相撲の開始、横綱力士碑の建立、伊能忠敬像の建立までの年表。</desc>
     <rect width="300" height="110" fill="#f5efe4"/>
     <line x1="30" y1="54" x2="270" y2="54" stroke="#b9ac94" stroke-width="2.2"/>
     <path d="M270 54 l-8 -4 M270 54 l-8 4" stroke="#b9ac94" stroke-width="2.2" fill="none"/>
@@ -308,19 +308,19 @@ const figures: Record<string, Figure> = {
     <text x="40" y="80" font-size="10.5" fill="#2b2420" text-anchor="middle">富岡八幡宮</text>
     <text x="40" y="92" font-size="10.5" fill="#2b2420" text-anchor="middle">創建</text>
     <circle cx="115" cy="54" r="9" fill="#b5533c"/>
-    <text x="115" y="34" font-size="11" font-weight="700" fill="#2b2420" text-anchor="middle">1642</text>
-    <text x="115" y="80" font-size="10.5" fill="#2b2420" text-anchor="middle">深川八幡祭り</text>
-    <text x="115" y="92" font-size="10.5" fill="#2b2420" text-anchor="middle">始まる</text>
+    <text x="115" y="34" font-size="11" font-weight="700" fill="#2b2420" text-anchor="middle">1684</text>
+    <text x="115" y="80" font-size="10.5" fill="#2b2420" text-anchor="middle">境内で勧進</text>
+    <text x="115" y="92" font-size="10.5" fill="#2b2420" text-anchor="middle">相撲が始まる</text>
     <circle cx="195" cy="54" r="9" fill="#1b4b43"/>
-    <text x="195" y="34" font-size="11" font-weight="700" fill="#2b2420" text-anchor="middle">1684</text>
-    <text x="195" y="80" font-size="10.5" fill="#2b2420" text-anchor="middle">境内で勧進</text>
-    <text x="195" y="92" font-size="10.5" fill="#2b2420" text-anchor="middle">相撲が解禁</text>
+    <text x="195" y="34" font-size="11" font-weight="700" fill="#2b2420" text-anchor="middle">1900</text>
+    <text x="195" y="80" font-size="10.5" fill="#2b2420" text-anchor="middle">横綱力士碑</text>
+    <text x="195" y="92" font-size="10.5" fill="#2b2420" text-anchor="middle">を建立</text>
     <circle cx="260" cy="54" r="9" fill="#2b2420"/>
     <text x="260" y="34" font-size="11" font-weight="700" fill="#2b2420" text-anchor="middle">2001</text>
     <text x="260" y="80" font-size="10.5" fill="#2b2420" text-anchor="middle">伊能忠敬</text>
     <text x="260" y="92" font-size="10.5" fill="#2b2420" text-anchor="middle">像を建立</text>
   </svg>
-  <figcaption>富岡八幡宮は寛永4年（1627年）の創建以来、相撲・祭り・測量という性格の異なる3つの歴史を重ねてきました。貞享元年（1684年）に境内での勧進相撲が解禁され、以後およそ100年にわたり本場所が開かれています。</figcaption>
+  <figcaption>富岡八幡宮は寛永4年（1627年）の創建以来、相撲・祭り・測量という性格の異なる3つの歴史を重ねてきました。貞享元年（1684年）に境内で勧進相撲が行われ、以後およそ100年にわたり本場所が開かれています。</figcaption>
 </figure>`,
   },
   faq: {
