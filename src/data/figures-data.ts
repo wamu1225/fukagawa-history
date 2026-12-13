@@ -355,28 +355,28 @@ const figures: Record<string, Figure> = {
     html: `<figure class="fig">
   <svg viewBox="0 0 300 110" width="100%" role="img" aria-labelledby="kiba-title kiba-desc">
     <title id="kiba-title">木場の移り変わりの年表の図</title>
-    <desc id="kiba-desc">材木置場を深川に集めたとされる寛永18年から、元禄14年の埋め立て、防災拠点としての位置づけ、新木場への移転までの年表。</desc>
+    <desc id="kiba-desc">大火のあと永代島が材木置場に指定された寛永18年から、元禄14年の自力造成、昭和45年の移転決定、新木場への移転までの年表。</desc>
     <rect width="300" height="110" fill="#f5efe4"/>
     <line x1="30" y1="54" x2="270" y2="54" stroke="#b9ac94" stroke-width="2.2"/>
     <path d="M270 54 l-8 -4 M270 54 l-8 4" stroke="#b9ac94" stroke-width="2.2" fill="none"/>
     <circle cx="40" cy="54" r="9" fill="#b5533c"/>
     <text x="40" y="34" font-size="11" font-weight="700" fill="#2b2420" text-anchor="middle">1641</text>
     <text x="40" y="80" font-size="10.5" fill="#2b2420" text-anchor="middle">材木置場を</text>
-    <text x="40" y="92" font-size="10.5" fill="#2b2420" text-anchor="middle">深川へ(説)</text>
+    <text x="40" y="92" font-size="10.5" fill="#2b2420" text-anchor="middle">永代島に指定</text>
     <circle cx="115" cy="54" r="9" fill="#1b4b43"/>
     <text x="115" y="34" font-size="11" font-weight="700" fill="#2b2420" text-anchor="middle">1701</text>
-    <text x="115" y="80" font-size="10.5" fill="#2b2420" text-anchor="middle">材木問屋が</text>
-    <text x="115" y="92" font-size="10.5" fill="#2b2420" text-anchor="middle">低湿地を埋立</text>
+    <text x="115" y="80" font-size="10.5" fill="#2b2420" text-anchor="middle">材木商が自力で</text>
+    <text x="115" y="92" font-size="10.5" fill="#2b2420" text-anchor="middle">木場を造成</text>
     <circle cx="190" cy="54" r="9" fill="#b5533c"/>
-    <text x="190" y="34" font-size="11" font-weight="700" fill="#2b2420" text-anchor="middle">1969</text>
-    <text x="190" y="80" font-size="10.5" fill="#2b2420" text-anchor="middle">防災拠点に</text>
-    <text x="190" y="92" font-size="10.5" fill="#2b2420" text-anchor="middle">位置づけ</text>
+    <text x="190" y="34" font-size="11" font-weight="700" fill="#2b2420" text-anchor="middle">1970</text>
+    <text x="190" y="80" font-size="10.5" fill="#2b2420" text-anchor="middle">新木場への</text>
+    <text x="190" y="92" font-size="10.5" fill="#2b2420" text-anchor="middle">移転が決定</text>
     <circle cx="260" cy="54" r="9" fill="#2b2420"/>
     <text x="260" y="34" font-size="11" font-weight="700" fill="#2b2420" text-anchor="middle">1974〜</text>
     <text x="260" y="80" font-size="10.5" fill="#2b2420" text-anchor="middle">新木場へ</text>
     <text x="260" y="92" font-size="10.5" fill="#2b2420" text-anchor="middle">移転</text>
   </svg>
-  <figcaption>江戸以来の貯木場は、昭和44年（1969年）の江東再開発構想で防災拠点と位置づけられ、材木関連業者の新木場移転を経て、今は木場公園・木場親水公園という緑地に変わっています。</figcaption>
+  <figcaption>江戸以来の貯木場は、昭和45年（1970年）に新木場への移転が決まり、1974〜1976年の移転を経て、今は木場公園・木場親水公園という緑地に変わっています。</figcaption>
 </figure>`,
   },
   onagigawa: {
