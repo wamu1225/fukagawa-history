@@ -274,25 +274,25 @@ const figures: Record<string, Figure> = {
     html: `<figure class="fig">
   <svg viewBox="0 0 300 180" width="100%" role="img" aria-labelledby="meshi-title meshi-desc">
     <title id="meshi-title">深川めしの二つの形の比較図</title>
-    <desc id="meshi-desc">船上の漁師の賄いだったぶっかけ飯と、のちに陸で働く人向けに広まった炊き込みご飯を並べて比べる図。</desc>
+    <desc id="meshi-desc">農林水産省が挙げる深川めしの二つの形、ぶっかけと炊き込みを並べて比べる図。</desc>
     <rect width="300" height="180" fill="#f5efe4"/>
     <rect x="8" y="12" width="130" height="130" rx="3" fill="none" stroke="#1b4b43" stroke-width="2"/>
     <text x="73" y="34" font-size="12.5" font-weight="700" fill="#1b4b43" text-anchor="middle">ぶっかけ飯</text>
-    <text x="73" y="50" font-size="11" fill="#6b6259" text-anchor="middle">（原形）</text>
-    <text x="73" y="76" font-size="11.5" fill="#2b2420" text-anchor="middle">船上の漁師の賄い</text>
-    <text x="73" y="96" font-size="11.5" fill="#2b2420" text-anchor="middle">あさりとネギを煮て</text>
-    <text x="73" y="112" font-size="11.5" fill="#2b2420" text-anchor="middle">冷や飯にかける</text>
+    <text x="73" y="50" font-size="11" fill="#6b6259" text-anchor="middle">（元来の形）</text>
+    <text x="73" y="76" font-size="11.5" fill="#2b2420" text-anchor="middle">生のアサリとネギを</text>
+    <text x="73" y="96" font-size="11.5" fill="#2b2420" text-anchor="middle">味噌でさっと煮て</text>
+    <text x="73" y="112" font-size="11.5" fill="#2b2420" text-anchor="middle">汁ごとご飯にかける</text>
     <path d="M142 77 h14 m-5 -4 l5 4 l-5 4" stroke="#6b6259" stroke-width="2" fill="none"/>
-    <text x="149" y="64" font-size="11" fill="#6b6259" text-anchor="middle">のち</text>
+    <text x="149" y="64" font-size="11" fill="#6b6259" text-anchor="middle">もう一つ</text>
     <rect x="162" y="12" width="130" height="130" rx="3" fill="none" stroke="#b5533c" stroke-width="2"/>
     <text x="227" y="34" font-size="12.5" font-weight="700" fill="#b5533c" text-anchor="middle">炊き込みご飯</text>
-    <text x="227" y="50" font-size="11" fill="#6b6259" text-anchor="middle">（のちに広まる）</text>
-    <text x="227" y="76" font-size="11.5" fill="#2b2420" text-anchor="middle">大工・職人など</text>
-    <text x="227" y="96" font-size="11.5" fill="#2b2420" text-anchor="middle">陸で働く人向け</text>
-    <text x="227" y="112" font-size="11.5" fill="#2b2420" text-anchor="middle">出汁で米を炊く</text>
+    <text x="227" y="50" font-size="11" fill="#6b6259" text-anchor="middle">（ぬきみを使う）</text>
+    <text x="227" y="76" font-size="11.5" fill="#2b2420" text-anchor="middle">ぬきみ（むき身）を</text>
+    <text x="227" y="96" font-size="11.5" fill="#2b2420" text-anchor="middle">具と一緒に</text>
+    <text x="227" y="112" font-size="11.5" fill="#2b2420" text-anchor="middle">炊き込む</text>
     <text x="150" y="166" font-size="11.5" fill="#2b2420" text-anchor="middle">どちらもあさりが主役</text>
   </svg>
-  <figcaption>深川めしは、干潟がもたらしたあさりを使う二つの形で受け継がれています。</figcaption>
+  <figcaption>深川めしには「ぶっかけ」と「炊き込み」の2種類があり、どちらも干潟のアサリが主役です。</figcaption>
 </figure>`,
   },
   'tomioka-hachimangu': {
