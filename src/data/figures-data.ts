@@ -327,7 +327,7 @@ const figures: Record<string, Figure> = {
     html: `<figure class="fig">
   <svg viewBox="0 0 300 180" width="100%" role="img" aria-labelledby="faqc-title faqc-desc">
     <title id="faqc-title">6つの水路の現在の姿の図</title>
-    <desc id="faqc-desc">小名木川・大横川・平久川は現役の川、仙台堀川・古石場川は親水公園、油堀川は埋め立てられて首都高速の高架になっていることを示す一覧図。</desc>
+    <desc id="faqc-desc">小名木川・大横川・平久川は現役の川、仙台堀川は大横川より東が親水公園（西は現役の川）、古石場川は親水公園、油堀川は埋め立てられて首都高速の高架になっていることを示す一覧図。</desc>
     <rect width="300" height="180" fill="#f5efe4"/>
     <circle cx="20" cy="26" r="6" fill="#1b4b43"/>
     <text x="34" y="30" font-size="12" font-weight="700" fill="#2b2420">小名木川</text>
@@ -340,7 +340,7 @@ const figures: Record<string, Figure> = {
     <text x="104" y="82" font-size="11.5" fill="#2b2420">現役の川（水面が続く）</text>
     <circle cx="20" cy="104" r="6" fill="#8fae86"/>
     <text x="34" y="108" font-size="12" font-weight="700" fill="#2b2420">仙台堀川</text>
-    <text x="104" y="108" font-size="11.5" fill="#2b2420">親水公園（水路の形が残る）</text>
+    <text x="104" y="108" font-size="11.5" fill="#2b2420">東は親水公園、西は今も川</text>
     <circle cx="20" cy="130" r="6" fill="#8fae86"/>
     <text x="34" y="134" font-size="12" font-weight="700" fill="#2b2420">古石場川</text>
     <text x="104" y="134" font-size="11.5" fill="#2b2420">親水公園（水路の形が残る）</text>

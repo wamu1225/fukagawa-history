@@ -59,7 +59,7 @@ export const routeStops: RouteStop[] = [
     name: '仙台堀川親水公園',
     area: '清澄〜東陽',
     category: 'canal',
-    whatWasHere: '深川の中心部を東西に貫いていた運河。昭和53年（1978年）から埋め立てられ、川幅を7分の1に狭めて公園になった。',
+    whatWasHere: '深川の中心部を東西に貫いていた運河。大横川との合流部より東側が昭和53年（1978年）から埋め立てられ、川幅を7分の1に狭めて公園になった（西側は今も川）。',
     whatYouSeeToday: '水路と園路が細長く続く、江東区で最初の親水公園（昭和61年完成）。',
     articleId: 'sendaibori-furuishiba',
     lat: 35.6735,
