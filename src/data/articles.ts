@@ -93,7 +93,7 @@ export const articles: Article[] = [
       { label: '深川江戸資料館「資料館ノート」第136号（全長・川幅・開削の記述を確認。PDF）', url: 'https://www.kcf.or.jp/cms/files/pdf/original/15650_%E8%B3%87%E6%96%99%E9%A4%A8%E3%83%8E%E3%83%BC%E3%83%88136%E5%8F%B7.pdf' },
       { label: '東京都建設局「扇橋閘門」', url: 'https://www.kensetsu.metro.tokyo.lg.jp/jimusho/chisui/jigyou/suimon/image/ougibashi' },
     ],
-    body: `深川の運河網の中で最も古く、そして唯一、埋め立てられずに今も現役で流れているのが小名木川です。
+    body: `深川の運河網の中で最も古く、埋め立てられずに今も現役で流れているのが小名木川です。
 
 ## 塩を運ぶための直線水路
 
@@ -172,6 +172,7 @@ export const articles: Article[] = [
     updatedAt: '2026-12-21',
     sources: [
       { label: '江東区公式「親水公園について」', url: 'https://www.city.koto.lg.jp/470705/machizukuri/kasenkoen/shinsuikoen/17602.html' },
+      { label: '江東区公式「仙台堀川公園」', url: 'https://www.city.koto.lg.jp/470705/machizukuri/kasenkoen/shinsuikoen/17619.html' },
       { label: '江東区公式「古石場川親水公園」', url: 'http://www.city.koto.lg.jp/470705/machizukuri/kasenkoen/shinsuikoen/17623.html' },
       { label: '仙台市「仙台堀川（江東区深川）」（大横川との合流地点から東側が埋め立てられ親水公園となった）', url: 'https://www.city.sendai.jp/tokyojimu/shise/tokyo/masamuneko/sendaihorikawa.html' },
       { label: 'ROIS-DS人文学オープンデータ共同利用センター「江戸マップ」深川絵図（尾張屋版）', url: 'https://codh.rois.ac.jp/edo-maps/owariya/14/' },
@@ -269,7 +270,7 @@ export const articles: Article[] = [
 
 ## 北十間川から隅田川までの6.52km
 
-大横川は、江戸城から見て横に流れていることからその名がついたとされます。古くは「横堀」と呼ばれ、いまから300年ほど前、明暦の大火のあとに始まった開拓事業のなかで整備が進みました。東京都建設局によれば、北十間川から隅田川までの全長は6.52kmです。北十間川から竪川との合流部までは大横川親水公園として整備され、合流部から下流の川沿いには桜並木が多く、開花の時期はにぎわいます。
+大横川は、江戸城から見て横に流れていることからその名がついたとされます。古くは「横堀」と呼ばれ、明暦の大火（1657年）のあとに始まった開拓事業のなかで整備が進みました。東京都建設局によれば、北十間川から隅田川までの全長は6.52kmです。北十間川から竪川との合流部までは大横川親水公園として整備され、合流部から下流の川沿いには桜並木が多く、開花の時期はにぎわいます。
 
 ## 平久川の合流部に架かる東富橋
 
