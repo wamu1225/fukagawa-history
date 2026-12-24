@@ -88,7 +88,7 @@ export const articles: Article[] = [
     category: 'industry',
     title: '小名木川、今も流れる運河',
     dek: '埋め立てられず、開削から400年以上経った今も水面を保つ深川最古の運河。',
-    updatedAt: '2026-12-21',
+    updatedAt: '2026-12-24',
     sources: [
       { label: '深川江戸資料館「資料館ノート」第136号（全長・川幅・開削の記述を確認。PDF）', url: 'https://www.kcf.or.jp/cms/files/pdf/original/15650_%E8%B3%87%E6%96%99%E9%A4%A8%E3%83%8E%E3%83%BC%E3%83%88136%E5%8F%B7.pdf' },
       { label: '東京都建設局「扇橋閘門」', url: 'https://www.kensetsu.metro.tokyo.lg.jp/jimusho/chisui/jigyou/suimon/image/ougibashi' },
@@ -169,7 +169,7 @@ export const articles: Article[] = [
     category: 'industry',
     title: '仙台堀川と古石場川、親水公園に姿を変えた運河',
     dek: '川の幅を7分の1に狭めて、残りを公園にした江東区最初の親水公園です。',
-    updatedAt: '2026-12-21',
+    updatedAt: '2026-12-24',
     sources: [
       { label: '江東区公式「親水公園について」', url: 'https://www.city.koto.lg.jp/470705/machizukuri/kasenkoen/shinsuikoen/17602.html' },
       { label: '江東区公式「仙台堀川公園」', url: 'https://www.city.koto.lg.jp/470705/machizukuri/kasenkoen/shinsuikoen/17619.html' },
@@ -260,7 +260,7 @@ export const articles: Article[] = [
     category: 'industry',
     title: '大横川、深川の運河網をつなぐ南北の軸',
     dek: '北十間川から隅田川まで、全長6.52kmを南北に流れる。いまも桜並木と和船が春を飾る川。',
-    updatedAt: '2026-12-21',
+    updatedAt: '2026-12-24',
     sources: [
       { label: '東京都建設局「大横川」', url: 'https://www.kensetsu.metro.tokyo.lg.jp/river/kankyo/ikimono/river/river_suikei_arakawa/river_ooyokogawa' },
       { label: '江東区「震災復興橋梁」（東富橋の諸元）', url: 'https://www.city.koto.lg.jp/470208/shinsaihukkoukyouryou.html' },
