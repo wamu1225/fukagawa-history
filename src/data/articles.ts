@@ -382,9 +382,10 @@ export const articles: Article[] = [
     category: 'faq',
     title: '深川のよくある誤解：運河の名前、木場、深川めし、辰巳',
     dek: '似た名前の運河が多く、地名も産業も変化してきた深川では、思い込みが生まれやすくなります。',
-    updatedAt: '2026-12-21',
+    updatedAt: '2026-12-25',
     sources: [
       { label: '江東区公式「木場公園」（新木場移転の経緯）', url: 'https://www.city.koto.lg.jp/promotion/spot/kiba.html' },
+      { label: 'このまちアーカイブス（三井住友トラスト不動産）「深川で発展した産業」（1958年からの移転検討と1974〜1976年の移転を確認）', url: 'https://smtrc.jp/town-archives/city/fukagawa/p05.html' },
       { label: '農林水産省「うちの郷土料理」深川めし／深川丼', url: 'https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/34_1_tokyo.html' },
       { label: '江東区公式「江東区の地名由来」（辰巳が江戸城から見て南東の方角にあたること・町名の経緯を確認）', url: 'https://www.city.koto.lg.jp/103020/bunkasports/bunka/joho/6379.html' },
     ],
